@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Gokul Priyan 👋
 
-<!--
-**Gokulpriyan96/Gokulpriyan96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence & Data Science (2027)  
+🤖 AI/ML Enthusiast  
+💼 ML Intern at Cognifyz Technologies  
+🚀 Intel Core Team Member  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Skills
+- Python
+- Machine Learning
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Git & GitHub
+
+---
+
+## 🚀 Projects
+- IPL Score Prediction using Machine Learning
+- Glucose Level Prediction Model
+- AI Resume Screening System
+- Employee Sentiment Analysis
+
+---
+
+## 📫 Connect With Me
+LinkedIn: https://www.linkedin.com/in/gokul-priyan-96b807294?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
